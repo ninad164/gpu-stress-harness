@@ -1,0 +1,33 @@
+{
+  "artifact_kind": "sample_output_schema",
+  "sample_only": true,
+  "benchmark_executed": false,
+  "environment_assumption": "Local development target: RTX 4050 Laptop GPU on Windows/WSL2",
+  "host": {
+    "platform": "Windows laptop",
+    "linux_environment": "WSL2 Ubuntu 22.04",
+    "python_version": "3.10"
+  },
+  "runtime_expectation": {
+    "cuda_capable_device_expected": true,
+    "pytorch_expected": true,
+    "triton_expected": true,
+    "environment_guaranteed": false
+  },
+  "config": {
+    "workload": "gemm",
+    "size": 2048,
+    "dtype": "float16",
+    "iterations": 0,
+    "device_id": 0,
+    "device_name": "NVIDIA GeForce RTX 4050 Laptop GPU"
+  },
+  "result": {
+    "status": "sample_only",
+    "message": "No benchmark was executed. This file is included to demonstrate the expected summary schema."
+  },
+  "validation": {
+    "passed": false,
+    "reason": "A real benchmark run was not executed for this checked-in sample artifact."
+  }
+}

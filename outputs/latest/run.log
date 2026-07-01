@@ -1,0 +1,18 @@
+[sample] gpu-stress-harness
+[sample] checked-in artifact mode enabled
+[sample] purpose: demonstrate output schema and expected file structure
+[sample] benchmark executed: false
+[sample] sample_only: true
+[sample] environment assumption: Local development target: RTX 4050 Laptop GPU on Windows/WSL2
+[sample] host target: Windows laptop / WSL2 Ubuntu 22.04
+[sample] python target: 3.10
+[sample] runtime expectation: PyTorch + Triton environment expected but not guaranteed
+[sample] device_id: 0
+[sample] device_name: NVIDIA GeForce RTX 4050 Laptop GPU
+[sample] workload: gemm
+[sample] size: 2048
+[sample] dtype: float16
+[sample] iterations: 0
+[sample] note: no timing, bandwidth, TFLOP/s, or memory figures are included in this sample artifact
+[sample] note: validation remains false until a real CUDA benchmark run is executed
+[sample] output files are included to show consumers the shape and naming of generated artifacts

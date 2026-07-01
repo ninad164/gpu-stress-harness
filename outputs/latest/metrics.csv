@@ -1,0 +1,3 @@
+artifact_kind,sample_only,benchmark_executed,environment_assumption,workload,size,dtype,iterations,device_id,device_name,metric_name,metric_value,metric_unit,metric_status,notes
+sample_output_schema,true,false,"Local development target: RTX 4050 Laptop GPU on Windows/WSL2",gemm,2048,float16,0,0,"NVIDIA GeForce RTX 4050 Laptop GPU",execution_time_ms,,ms,not_collected,"No benchmark was executed; sample row included only to document CSV structure."
+sample_output_schema,true,false,"Local development target: RTX 4050 Laptop GPU on Windows/WSL2",gemm,2048,float16,0,0,"NVIDIA GeForce RTX 4050 Laptop GPU",throughput,,items_per_second,not_collected,"No benchmark was executed; placeholder metric field intentionally left empty."
